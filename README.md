@@ -19,7 +19,7 @@ This repository is intentionally a **thin academic demo**. It does not contain a
 ## Repository structure
 
 ```text
-eventpulse-taipei/
+BDA_Final_project/
   data/sample_events.csv
   docs/architecture.png
   docs/demand_survey_questions.md
@@ -59,8 +59,8 @@ Open:
 The sample run generates:
 
 - 42 raw event records
-- 10 duplicate/cross-listed records removed
-- 32 canonical events
+- 7 duplicate/cross-listed records removed
+- 35 canonical events
 - 24 mapped venues
 - Time window: 2026-06-20T10:00 to 2026-07-11T13:00
 

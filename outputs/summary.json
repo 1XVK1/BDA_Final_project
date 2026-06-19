@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-06-19T09:14:15",
+  "raw_events": 42,
+  "duplicates_removed": 7,
+  "canonical_events": 35,
+  "duplicate_ratio": 0.167,
+  "mapped_venues": 24,
+  "time_window_start": "2026-06-20T10:00",
+  "time_window_end": "2026-07-11T13:00",
+  "highest_competition_score": 40
+}
